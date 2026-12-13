@@ -1,4 +1,4 @@
-# Repository Guidelines
+# Prairie push relay
 
 ## Project Structure & Module Organization
 
@@ -20,7 +20,7 @@ This is the production Cloudflare Worker behind `push.prairie-server.org`. Code 
 - Production runs at `push.prairie-server.org`; `workers.dev` and preview URLs are
   disabled in `wrangler.jsonc`.
 
-## Build, Test, and Development Commands
+## Verification
 
 - `pnpm install --frozen-lockfile` installs pinned dependencies.
 - `pnpm run check` type-checks both `src/` and `test/` without emitting files.
@@ -78,3 +78,7 @@ audience and use formatting only when it improves readability.
   credentials, or provider secrets. Runtime secrets live in Cloudflare; CI gets
   only the narrowly scoped deployment token and account ID through the
   branch-selected GitHub `development` or `production` environment.
+
+For protocol, storage, privacy, quota, deployment or behavior changes,
+check [coordination requirements](CONTRIBUTING.md#before-you-start).
+For an authorized PR, follow [submission](CONTRIBUTING.md#open-the-pull-request).
