@@ -13,12 +13,12 @@
     "test:coverage": "node ./scripts/coverage-unsupported.mjs"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.11.3",
-    "@cloudflare/workers-types": "5.20261214.1",
-    "typescript": "7.0.2",
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@cloudflare/workers-types": "5.20261223.1",
+    "typescript": "7.1.2",
     "vitest": "4.1.12",
-    "wrangler": "4.173.1",
-    "oxlint": "1.98.0",
-    "oxlint-tsgolint": "7.0.2009"
+    "wrangler": "4.177.0",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000"
   }
 }
